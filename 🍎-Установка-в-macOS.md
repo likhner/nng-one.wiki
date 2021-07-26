@@ -7,18 +7,15 @@
         ``` bash
         echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.bash_profile
         echo 'export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.bash_profile
-        echo 'eval "$(pyenv init -)"' >> ~/.bash_profile
+        echo 'eval "$(pyenv init --path)"' >> ~/.bash_profile
         ```
     2. Для zsh
         ``` zsh
         echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.zshrc
         echo 'export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.zshrc
-        echo 'eval "$(pyenv init -)"' >> ~/.zshrc
+        echo 'eval "$(pyenv init --path)"' >> ~/.zshrc
         ```
-3. Перезапускаем оболочку
-    ```
-    exec "$SHELL"
-    ```
+3. Перезапускаем терминал
 4. Устанавливаем последнюю версию Python 
     ```
     pyenv install 3.?.?
